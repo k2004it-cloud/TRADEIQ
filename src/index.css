@@ -1,0 +1,173 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Semantic Trading & Status Colors */
+  --color-bullish: #10B981;
+  --color-on-bullish: #022C22;
+  --color-bullish-container: #064E3B;
+  --color-on-bullish-container: #A7F3D0;
+
+  --color-bearish: #F87171;
+  --color-on-bearish: #3C0909;
+  --color-bearish-container: #7F1D1D;
+  --color-on-bearish-container: #FECACA;
+
+  --color-warning: #F59E0B;
+  --color-on-warning: #451A03;
+  --color-warning-container: #78350F;
+  --color-on-warning-container: #FDE68A;
+
+  --color-electric-blue: #2563EB;
+  --color-on-electric-blue: #FFFFFF;
+  --color-cyan-accent: #06B6D4;
+  --color-on-cyan-accent: #083344;
+
+  /* Stitch Material Dark Palette */
+  --color-dark-primary: #B4C5FF;
+  --color-dark-on-primary: #002A78;
+  --color-dark-primary-container: #2563EB;
+  --color-dark-on-primary-container: #EEEFFF;
+
+  --color-dark-secondary: #4CD7F6;
+  --color-dark-on-secondary: #003640;
+  --color-dark-secondary-container: #03B5D3;
+  --color-dark-on-secondary-container: #00424E;
+
+  --color-dark-tertiary: #FFB596;
+  --color-dark-on-tertiary: #581E00;
+  --color-dark-tertiary-container: #BC4800;
+  --color-dark-on-tertiary-container: #FFEDE6;
+
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+
+  --color-dark-background: #0D1322;
+  --color-dark-on-background: #DDE2F8;
+  --color-dark-surface: #0D1322;
+  --color-dark-surface-dim: #0D1322;
+  --color-dark-surface-bright: #33394A;
+  --color-dark-surface-container-lowest: #080E1D;
+  --color-dark-surface-container-low: #151B2B;
+  --color-dark-surface-container: #191F2F;
+  --color-dark-surface-container-high: #242A3A;
+  --color-dark-surface-container-highest: #2F3445;
+
+  --color-dark-on-surface: #DDE2F8;
+  --color-dark-surface-variant: #434655;
+  --color-dark-on-surface-variant: #C3C6D7;
+  --color-dark-outline: #8D90A0;
+  --color-dark-outline-variant: #434655;
+  --color-dark-inverse-surface: #DDE2F8;
+  --color-dark-inverse-on-surface: #2A3040;
+  --color-dark-inverse-primary: #0053DB;
+
+  /* Spacing Tokens matching Stitch export */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 24px;
+  --spacing-page-margin: 20px;
+
+  /* Typography Families */
+  --font-display: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Red Hat Text", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Radio Canada Big", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Radio Canada Big", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+
+  /* Typography Scale */
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 30px;
+  --text-headline-lg--letter-spacing: -0.25px;
+
+  --text-headline-md: 18px;
+  --text-headline-md--line-height: 24px;
+  --text-headline-md--letter-spacing: -0.1px;
+
+  --text-title-md: 15px;
+  --text-title-md--line-height: 20px;
+  --text-title-md--letter-spacing: 0px;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0.1px;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 0.2px;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.4px;
+
+  --text-mono-lg: 20px;
+  --text-mono-lg--line-height: 26px;
+  --text-mono-lg--letter-spacing: -0.2px;
+
+  --text-mono-md: 13px;
+  --text-mono-md--line-height: 18px;
+  --text-mono-md--letter-spacing: 0px;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 14px;
+  --text-mono-sm--letter-spacing: 0.1px;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0D1322;
+    color: #DDE2F8;
+    font-family: var(--font-body);
+    color-scheme: dark;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #2F3445 #080E1D;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #080E1D;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: #2F3445;
+    border-radius: 3px;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

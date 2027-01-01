@@ -1,0 +1,6 @@
+{
+  "name": "NextMind TradeIQ",
+  "description": "Institutional multi-asset trading terminal, live watchlists, order book execution, and AI market intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
